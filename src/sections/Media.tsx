@@ -45,6 +45,7 @@ function normalizeArticle(value: unknown, index: number): MediaArticle {
     id: firstString(record, ["id", "slug"]) || `media-record-${index + 1}`,
     publication: firstString(record, ["publication", "publicationName", "outlet", "source"]) || "Publication unavailable",
     headline: firstString(record, ["headline", "title", "articleTitle"]) || "Headline unavailable",
+    subheadline: firstString(record, ["subheadline", "subtitle"]),
     date,
     dateLabel: dateObject ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric" }).format(dateObject) : "Date unavailable",
     year: dateObject ? String(dateObject.getFullYear()) : "",
@@ -108,6 +109,7 @@ export default function Media({ page = false }: MediaProps) {
               <div>
                 <p className="media-video-modal-meta">{activeVideo.publication} · {activeVideo.dateLabel}</p>
                 <h3>{activeVideo.headline}</h3>
+                {activeVideo.subheadline && <p className="media-video-modal-subheadline">{activeVideo.subheadline}</p>}
               </div>
               <button
                 type="button"

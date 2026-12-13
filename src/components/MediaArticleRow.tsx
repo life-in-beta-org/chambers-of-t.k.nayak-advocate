@@ -4,6 +4,7 @@ export interface MediaArticle {
   id: string;
   publication: string;
   headline: string;
+  subheadline?: string;
   date: string;
   dateLabel: string;
   year: string;

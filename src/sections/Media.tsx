@@ -124,8 +124,8 @@ export default function Media({ page = false }: MediaProps) {
               <iframe
                 src={activeVideo.embedUrl}
                 title={activeVideo.headline}
-                width="380"
-                height="476"
+                width="560"
+                height="430"
                 style={{ border: "none", overflow: "hidden" }}
                 scrolling="no"
                 frameBorder="0"

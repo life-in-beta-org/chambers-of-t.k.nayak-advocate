@@ -545,7 +545,7 @@
 .media-article-row-unlinked h3 { color: inherit; }
 .media-article-row-button { width: 100%; background: none; border: none; border-bottom: 1px solid var(--border); text-align: left; font: inherit; color: inherit; cursor: pointer; }
 .media-video-modal-backdrop { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 1.25rem; background: rgba(10, 10, 12, .78); backdrop-filter: blur(4px); }
-.media-video-modal { width: min(100%, 428px); background: var(--bg, #111); color: var(--text, #f5f5f5); border: 1px solid var(--border); padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
+.media-video-modal { width: min(100%, 608px); background: var(--bg, #111); color: var(--text, #f5f5f5); border: 1px solid var(--border); padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
 .media-video-modal-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
 .media-video-modal-meta { margin: 0 0 .25rem; color: var(--text-muted); font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; }
 .media-video-modal-header h3 { margin: 0; font-size: 1.1rem; line-height: 1.25; color: var(--text-heading, inherit); }

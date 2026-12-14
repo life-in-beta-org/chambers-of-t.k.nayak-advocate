@@ -121,17 +121,24 @@ export default function Media({ page = false }: MediaProps) {
               </button>
             </div>
             <div className="media-video-modal-frame">
-              <iframe
-                src={activeVideo.embedUrl}
-                title={activeVideo.headline}
-                width="560"
-                height="430"
-                style={{ border: "none", overflow: "hidden" }}
-                scrolling="no"
-                frameBorder="0"
-                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                allowFullScreen
-              />
+              {(() => {
+                const params = new URL(activeVideo.embedUrl).searchParams;
+                const iframeWidth = params.get("width") || "560";
+                const iframeHeight = params.get("height") || "430";
+                return (
+                  <iframe
+                    src={activeVideo.embedUrl}
+                    title={activeVideo.headline}
+                    width={iframeWidth}
+                    height={iframeHeight}
+                    style={{ border: "none", overflow: "hidden" }}
+                    scrolling="no"
+                    frameBorder="0"
+                    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                    allowFullScreen={false}
+                  />
+                );
+              })()}
             </div>
           </div>
         </div>
